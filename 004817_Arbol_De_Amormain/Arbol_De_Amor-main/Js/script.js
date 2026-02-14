@@ -70,7 +70,7 @@ function getURLParam(name) {
 function showDedicationText() { //seguidores
   let text = getURLParam('text');
   if (!text) {
-    text = `Para mi Estéfano:\n\nNunca esperé celebrar esto con alguien, yo siempre anadaba muy enfocada en los estudios. Pero un día apareciste tú, y me cambiaste TODO, mi forma de pensar, mi forma de actuar... creaste una versión única en mi, de la cual tu eres el único espectador. Y bueno eso es algo muy bonito, y por eso mismo que tu creaste en mí, por ese sentimiento tan grande.... Te quiero decir, que te amo mucho y también preguntarte, ¿Quieres ser mi San Valentín?.`;  } else {
+    text = `Para mi Estéfano:\n\nNunca esperé celebrar esto con alguien, yo siempre andaba muy enfocada en los estudios. Pero un día apareciste tú, y me cambiaste TODO, mi forma de pensar, mi forma de actuar... creaste una versión única en mi, de la cual tú eres el único espectador. Y bueno eso es algo muy bonito, y por eso mismo que tu creaste en mí, por ese sentimiento tan grande.... Te quiero decir, que te amo mucho y también preguntarte, ¿Quieres ser mi San Valentín?.`;  } else {
     text = decodeURIComponent(text).replace(/\\n/g, '\n');
   }
   const container = document.getElementById('dedication-text');
